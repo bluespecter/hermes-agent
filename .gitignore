@@ -1,4 +1,7 @@
 .DS_Store
+# AI Assistant configs (generated at runtime)
+.claude/
+.agents/
 /venv/
 /venv.old/
 /venv.stale.runtime-*/
